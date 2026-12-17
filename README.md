@@ -2,9 +2,9 @@
 
 # WeSync
 
-让 Mac 上用来双开的 WeChatting 自动跟随 WeChat 更新。
+让 Mac 上用来双开的微信自动跟随 WeChat 更新。
 
-Keeps WeChatting, a second copy of WeChat on your Mac, at the same version as WeChat.
+Keeps the second copy of WeChat on your Mac, at the same version as WeChat.
 
 ## 为什么需要它 / Why
 
